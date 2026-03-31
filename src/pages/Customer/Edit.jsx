@@ -64,7 +64,6 @@ const EditCustomer = ({ singleData }) => {
     <Modals modalId="editCustomer" title={t("EditCustomer")}>
       <Form onSubmit={handleSubmit(onSubmit)}>
         <Row className="g-4">
->
           <Col md={6}>
             <FormInput
               label={<small>{t("Name")} <span className="text-danger">*</span></small>}
